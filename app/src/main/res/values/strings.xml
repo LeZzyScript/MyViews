@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">MyViews</string>
+    <string name="title_activity_home_view">HomeView</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="search_name">Search on eBay</string>
 </resources>
