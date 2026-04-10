@@ -6,4 +6,11 @@
     </style>
 
     <style name="Theme.MyViews" parent="Base.Theme.MyViews" />
+
+    <style name="SearchViewStyle" parent="Widget.AppCompat.SearchView">
+        <item name="android:queryHint">Search eBay...</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textColorHint">#80FFFFFF</item>
+        <item name="searchViewStyle">@style/SearchViewStyle</item>
+    </style>
 </resources>
